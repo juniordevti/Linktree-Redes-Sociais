@@ -1,10 +1,6 @@
 # 🌐 Linktree - Junior Dev
 
-Este projeto é uma página estilo Linktree desenvolvida para centralizar meus principais links, redes sociais e projetos em um único lugar.
-
-## 🚀 Acesse o projeto
-
-👉 https://juniordevti.github.io/meusitepessoal/
+Este projeto é uma página estilo Linktree desenvolvida para centralizar meus principais links, redes sociais e projetos em um único lugar
 
 ---
 
