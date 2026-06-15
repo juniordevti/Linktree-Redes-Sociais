@@ -1,54 +1,59 @@
 document.addEventListener("DOMContentLoaded", () => {
   const profileImage = document.querySelector(".profile-image");
-  const buttons = document.querySelectorAll(".link-button");
   const username = document.querySelector(".username");
+  const bio = document.querySelector(".bio");
+  const buttons = document.querySelectorAll(".link-button");
+  const container = document.querySelector(".container");
 
+  // Entrada geral da página
+  setTimeout(() => {
+    container?.classList.add("show");
+  }, 100);
+
+  // Animação do nome
   if (username) {
-    username.style.opacity = "0";
-    username.style.transform = "translateY(-20px)";
-
     setTimeout(() => {
-      username.style.transition = "all 0.8s ease";
-      username.style.opacity = "1";
-      username.style.transform = "translateY(0)";
-    }, 200);
+      username.classList.add("show");
+    }, 300);
   }
 
-  if (profileImage) {
-    profileImage.style.opacity = "0";
-    profileImage.style.transform = "scale(0.7)";
-
+  // Animação descrição
+  if (bio) {
     setTimeout(() => {
-      profileImage.style.transition = "all 1s ease";
-      profileImage.style.opacity = "1";
-      profileImage.style.transform = "scale(1)";
+      bio.classList.add("show");
+    }, 500);
+  }
+
+  // Foto de perfil
+  if (profileImage) {
+    setTimeout(() => {
+      profileImage.classList.add("show");
     }, 400);
 
     profileImage.addEventListener("click", () => {
-      profileImage.style.transform = "scale(1.12) rotate(5deg)";
+      profileImage.classList.add("clicked");
+
       setTimeout(() => {
-        profileImage.style.transform = "scale(1) rotate(0deg)";
-      }, 300);
+        profileImage.classList.remove("clicked");
+      }, 400);
     });
   }
 
+  // Botões com delay individual
   buttons.forEach((button, index) => {
-    button.style.opacity = "0";
-    button.style.transform = "translateY(20px)";
-
     setTimeout(
       () => {
-        button.style.transition = "all 0.6s ease";
-        button.style.opacity = "1";
-        button.style.transform = "translateY(0)";
+        button.classList.add("show");
       },
-      300 + index * 150,
+      700 + index * 120,
     );
 
+    // efeito clique
     button.addEventListener("click", () => {
-      button.style.transform = "scale(0.96)";
+      button.classList.add("pressed");
+
       setTimeout(() => {
-        button.style.transform = "scale(1)";
+        button.classList.remove("pressed");
       }, 150);
     });
   });
