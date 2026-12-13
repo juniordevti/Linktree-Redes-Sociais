@@ -3,131 +3,163 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050816" />
 
-    <title>Júnior Silva | Fullstack Developer</title>
-
+    <title>Valdernandes | Frontend Developer</title>
     <meta
       name="description"
-      content="Júnior Silva - Desenvolvedor Fullstack. Confira meus projetos e redes sociais."
+      content="Valdernandes (Júnior Dev TI) - Desenvolvedor Frontend. Confira meus projetos e redes sociais."
     />
+    <link rel="canonical" href="https://juniorti.vercel.app/" />
 
+    <!-- Open Graph / Redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Valdernandes | Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Confira meus projetos, portfólio e redes sociais."
+    />
+    <meta property="og:url" content="https://juniorti.vercel.app/" />
+    <meta property="og:image" content="https://juniorti.vercel.app/image.png" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Performance: conexão antecipada com o CDN de ícones -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="favicon.svg" type="image/x-icon" />
-
-    <!-- Ícones -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
     />
   </head>
 
-  <body class="gradient-bg">
+  <body>
+    <div class="stars-bg" aria-hidden="true">
+      <div id="stars"></div>
+      <div id="stars2"></div>
+      <div id="stars3"></div>
+    </div>
     <main class="container">
-      <div class="profile-area">
+      <header class="profile-area">
         <div class="profile-glow">
           <img
-            src="6RWYiGu.jpeg"
-            alt="Foto de perfil de Júnior Silva"
+            src="image.png"
+            alt="Foto de perfil de Valdernandes"
             class="profile-image"
+            width="110"
+            height="110"
+            decoding="async"
+            fetchpriority="high"
           />
         </div>
 
         <h1 class="username">
-          Valdernandes Júnior
-          <span
-            style="
-              display: block;
-              margin-top: 8px;
-              font-size: 16px;
-              font-weight: 600;
-              letter-spacing: 1px;
-              color: #38bdf8;
-              text-transform: uppercase;
-            "
-          >
-            Fullstack Junior
-          </span>
+          Valdernandes
+          <span class="role">Frontend Developer</span>
         </h1>
 
-        <div class="status">
-          <span class="status-dot"></span>
-
+        <p class="status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
           Disponível para projetos
-        </div>
+        </p>
 
-        <p class="bio">Fullstack Developer | Criando soluções com código</p>
-      </div>
+        <p class="bio">
+          Construo interfaces modernas, rápidas e acessíveis com React, Next.js
+          e TypeScript.
+        </p>
+      </header>
 
-      <section class="links">
+      <nav class="links" aria-label="Links e redes sociais">
+        <a
+          href="https://projetoperfil.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-button btn-portfolio"
+        >
+          <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+          Portfólio
+        </a>
+
         <a
           href="https://juniorti.vercel.app/"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-website"
         >
-          <i class="fa-solid fa-globe"></i>
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
           Website
         </a>
 
         <a
-          href="https://www.instagram.com/juniorsilva_dev/"
+          href="https://www.instagram.com/desenvolvedorxd2000"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-instagram"
         >
-          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           Instagram
         </a>
 
         <a
           href="https://www.youtube.com/@Junior_TI"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-youtube"
         >
-          <i class="fa-brands fa-youtube"></i>
+          <i class="fa-brands fa-youtube" aria-hidden="true"></i>
           YouTube
         </a>
 
         <a
-          href="https://open.spotify.com/user/31oxlgc75omk6uqzoxbdsrvcbakq?si=f176a809c7e64972"
+          href="https://open.spotify.com/user/31oxlgc75omk6uqzoxbdsrvcbakq"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-spotify"
         >
-          <i class="fa-brands fa-spotify"></i>
+          <i class="fa-brands fa-spotify" aria-hidden="true"></i>
           Spotify
         </a>
 
         <a
           href="https://www.linkedin.com/in/junior-dev-624840243/"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-linkedin"
         >
-          <i class="fa-brands fa-linkedin"></i>
-          Linkedin
+          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          LinkedIn
         </a>
 
         <a
           href="https://discord.gg/4VRgJGvJbH"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-discord-server"
         >
-          <i class="fa-brands fa-discord"></i>
+          <i class="fa-brands fa-discord" aria-hidden="true"></i>
           Servidor Discord
         </a>
 
         <a
           href="https://github.com/juniordevti"
           target="_blank"
+          rel="noopener noreferrer"
           class="link-button btn-github"
         >
-          <i class="fa-brands fa-github"></i>
-          Github
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          GitHub
         </a>
-      </section>
+      </nav>
 
       <footer>
-        <span> © 2026 Júnior Silva </span>
+        <small>&copy; <span id="year">2026</span> Valdernandes Frontend</small>
       </footer>
     </main>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
