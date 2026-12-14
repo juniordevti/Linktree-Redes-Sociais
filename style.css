@@ -366,6 +366,13 @@ html {
   color: #111827;
 }
 
+.link-button.is-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+  filter: grayscale(1);
+}
+
 .btn-instagram {
   background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
 }
